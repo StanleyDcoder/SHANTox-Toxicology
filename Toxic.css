@@ -61,6 +61,14 @@ header button {
     cursor: pointer;
 }
 
+header button:hover {
+    background: #fff;
+    color: #578bb5;
+    box-shadow: 1px 1px 8px 6px rgba(37, 64, 101, 0.6);
+    transform: scale(1.1,1);
+    transition: all 0.4s ease-out 0s;
+}
+
 .hero {
     max-height: 80vh;
     width: 100%;
