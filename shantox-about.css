@@ -1,0 +1,25 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+section {
+    width: 700px;
+    margin-bottom: 50px;
+    font-size: 20px;
+    margin: 20px 20px 50px 20px;
+}
+
+section h3 {
+    background: #4c9bdc;
+    width: fit-content;
+    color: #f9f9f9;
+}
