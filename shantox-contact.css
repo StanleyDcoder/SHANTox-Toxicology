@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+form {
+    width: 500px;
+    border: 1px solid #000;
+    justify-self: center;
+}
+
+section {
+    min-height: 60vh;
+}
+
+section div h2 {
+    font-size: 35px;
+}
+
+section div p {
+    font-size: 20px;
+    margin: 30px 20px;
+}
+
+section div a {
+    color: #333;
+}
